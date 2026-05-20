@@ -1,0 +1,6 @@
+# Ignore file
+
+# Ignore folder
+bin/
+build/
+lessons/
